@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Team | Magazine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body class="magazine-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="revista.html" class="brand-logo">
+          Aurora <span class="aurora-word">Team</span>
+        </a>
+        <a href="index.html" class="back-cover-link">← Cover</a>
+      </div>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to light mode"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navDrawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-drawer" id="navDrawer" aria-label="Magazine sections">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link nav-link--home"><span class="nav-num">←</span> Cover Page</a></li>
+        <li><a href="#sec-01" class="nav-link"><span class="nav-num">01</span> Problem</a></li>
+        <li><a href="#sec-02" class="nav-link"><span class="nav-num">02</span> Evidence of the Problem</a></li>
+        <li><a href="#sec-03" class="nav-link"><span class="nav-num">03</span> Causes</a></li>
+        <li><a href="#sec-04" class="nav-link"><span class="nav-num">04</span> Question and Objective</a></li>
+        <li><a href="#sec-05" class="nav-link"><span class="nav-num">05</span> Proposed Solution</a></li>
+        <li><a href="#sec-06" class="nav-link"><span class="nav-num">06</span> Contribution of Each Specialty</a></li>
+        <li><a href="#sec-07" class="nav-link"><span class="nav-num">07</span> Level of Concreteness</a></li>
+        <li><a href="#sec-08" class="nav-link"><span class="nav-num">08</span> Work Plan</a></li>
+        <li><a href="#sec-09" class="nav-link"><span class="nav-num">09</span> How Will We Know If It Works?</a></li>
+        <li><a href="#sec-10" class="nav-link"><span class="nav-num">10</span> Risk and Plan B</a></li>
+        <li><a href="#sec-11" class="nav-link"><span class="nav-num">11</span> A Look to the Future</a></li>
+        <li><a href="#sec-12" class="nav-link"><span class="nav-num">12</span> Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <main class="magazine-main">
+    <section class="magazine-hero" aria-label="Magazine header">
+      <div class="hero-meta">
+        <span>ISSUE 2026</span>
+        <span>ENGLISH CLASS</span>
+      </div>
+
+      <h1 class="hero-title">
+        Aurora <span class="aurora-word">Team</span>
+      </h1>
+      <p class="hero-subtitle">
+        Module classroom heat, air conditioning conditions, and a step-by-step plan.
+      </p>
+
+      <!-- Future image slot: add <img src="img/hero.jpg" alt="..."> and remove media-slot--hidden -->
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </section>
+
+    <!-- 1. PROBLEM -->
+    <article id="sec-01" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">01</span>
+        <h2>Problem</h2>
+      </div>
+      <p class="lead-text">
+        The lack of functional air conditioning units in the module classrooms creates an environment that is too hot for studying.
+      </p>
+      <p>
+        <strong>What is happening?</strong> Temperatures inside the classroom rise significantly, and the atmosphere becomes stifling. Students sweat, develop headaches, tire quickly, and are unable to concentrate. Teachers have to open doors and windows, but this only lets in more heat and dust.
+      </p>
+      <ul class="info-list">
+        <li><strong>Where?</strong> At the ITACE Campus, in some of the module classrooms.</li>
+        <li><strong>Who does it affect?</strong> The students and teachers at the school.</li>
+        <li><strong>Since when?</strong> Since students began attending classes in the classrooms. The problem has worsened over the last few semesters.</li>
+      </ul>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 2. EVIDENCE OF THE PROBLEM -->
+    <article id="sec-02" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">02</span>
+        <h2>Evidence of the Problem</h2>
+      </div>
+      <p>
+        As evidence, we present surveys conducted among various students at the institution, who provided responses based on the conditions of their modular classrooms.
+      </p>
+      <p>
+        The results show that most students report having air conditioning that does not work, feeling unwell due to heat, and being unable to concentrate in class. The highest discomfort is reported at midday, from 11:00 a.m. to 2:00 p.m.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 3. CAUSES -->
+    <article id="sec-03" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">03</span>
+        <h2>Causes</h2>
+      </div>
+      <p>
+        The problem at the school is the lack of air conditioning or the lack of maintenance of the air conditioning units in the facilities.
+      </p>
+      <div class="subgrid">
+        <div class="subcard">
+          <h3>1. Lack of Maintenance</h3>
+          <ul class="info-list">
+            <li>Filters are not cleaned</li>
+            <li>Gas is not checked</li>
+          </ul>
+        </div>
+        <div class="subcard">
+          <h3>2. Overuse</h3>
+          <ul class="info-list">
+            <li>On all day long</li>
+            <li>Too many students in one classroom</li>
+          </ul>
+        </div>
+        <div class="subcard">
+          <h3>3. Old Installation</h3>
+          <ul class="info-list">
+            <li>Very old AC units</li>
+            <li>Damaged wiring</li>
+          </ul>
+        </div>
+        <div class="subcard">
+          <h3>4. Dust and Heat</h3>
+          <ul class="info-list">
+            <li>Dust blocks the AC</li>
+            <li>The heat in Reynosa overworks it</li>
+          </ul>
+        </div>
+        <div class="subcard">
+          <h3>5. Misuse</h3>
+          <ul class="info-list">
+            <li>Doors and windows left open</li>
+            <li>Set to a very low temperature</li>
+          </ul>
+        </div>
+      </div>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 4. QUESTION AND OBJECTIVE -->
+    <article id="sec-04" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">04</span>
+        <h2>Question and Objective</h2>
+      </div>
+      <p>
+        <strong>Question:</strong> How can we achieve adequate air conditioning in the classrooms?
+      </p>
+      <p>
+        <strong>Objective:</strong> For the administrators to take steps to solve this problem, since the students cannot resolve this on their own. The goal is to improve air conditioning performance and extend its functionality, benefiting not only current students but also future generations.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 5. PROPOSED SOLUTION -->
+    <article id="sec-05" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">05</span>
+        <h2>Proposed Solution</h2>
+      </div>
+      <p>The solutions proposed are:</p>
+      <ol class="numbered-list">
+        <li>That the managers request support from the government or municipality to maintain the air conditioners and that they receive constant maintenance or replacement if they no longer work.</li>
+        <li>Having break times for students and climate control for greater functionality.</li>
+        <li>Requesting the installation of industrial air conditioning for greater and more extensive functionality.</li>
+      </ol>
+      <p>
+        These solutions seem the most viable and least complex to us because they are solutions that can resolve this situation quickly and more efficiently than others, which are very absurd or very difficult to achieve.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 6. CONTRIBUTION OF EACH SPECIALTY -->
+    <article id="sec-06" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">06</span>
+        <h2>Contribution of Each Specialty</h2>
+      </div>
+      <p>
+        Based on the team discussions held during weeks 1, 2, and 3, a wide variety of ideas were proposed; ultimately, these were consolidated into a single solution.
+      </p>
+      <ul class="info-list">
+        <li><strong>Programming:</strong> Will design a digital form or survey to collect information from students, such as the temperature they perceive in their classrooms.</li>
+        <li><strong>Graphic Design:</strong> Will assist in creating a visual presentation regarding the status of the air conditioning / cooling systems to be submitted to school authorities.</li>
+        <li><strong>Maintenance:</strong> Will assist in creating a visual presentation of the findings to be submitted to school authorities.</li>
+        <li><strong>Combustion:</strong> Will help in understanding the factors that contribute to the heating of the classrooms and in identifying potential conditions that cause temperatures to rise.</li>
+      </ul>
+      <h3>How does mathematics contribute?</h3>
+      <p>
+        Mathematics will help us measure and calculate the percentage of students who believe their classroom needs air conditioning, establish a priority order based on our findings, and determine the amount of funds that would need to be raised, should we decide to hold a fundraiser as a "Plan B."
+      </p>
+      <p>
+        All the specializations will work together to collect data on air quality and environmental conditions, analyze that data, and present a proposal backed by evidence to our authorities.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 7. LEVEL OF CONCRETENESS -->
+    <article id="sec-07" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">07</span>
+        <h2>Level of Concreteness</h2>
+      </div>
+      <h3>Methodology</h3>
+      <ol class="numbered-list">
+        <li>Create a digital form for students to evaluate the temperature conditions and the operational status of the air conditioning units in their classrooms.</li>
+        <li>Collect and analyze the responses to identify the classrooms with the greatest needs.</li>
+        <li>Conduct a technical assessment of the existing equipment.</li>
+        <li>Submit a formal request to school authorities, calling for the installation of new units and the maintenance of existing ones.</li>
+        <li>If the institution fails to provide a solution, escalate the request to a higher-level educational authority.</li>
+        <li>As a final resort, propose a voluntary collection among students to contribute financially toward resolving the issue, ensuring, at all times, that there is proper authorization and transparency in the handling of the funds.</li>
+      </ol>
+      <h3>How far do we plan to go?</h3>
+      <p>
+        We plan to go as far as presenting our formal proposal, supported by statistical data and technical assessments. However, the actual implementation of the facilities will depend on the budget, permits, and the response from the authorities. Therefore, if our expectations are not met, we plan to file formal complaints and voice our dissatisfaction publicly, while simultaneously carrying out a fundraising effort as a "Plan B."
+      </p>
+      <p>
+        Should our request be granted, we plan to publicize our achievement and the institution's fulfillment of our request.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 8. WORK PLAN -->
+    <article id="sec-08" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">08</span>
+        <h2>Work Plan</h2>
+      </div>
+      <ol class="numbered-list">
+        <li>Identify the problem and establish the project objectives. (All team, 1 Day)</li>
+        <li>Complete the digital air-conditioning assessment form. (Programming, 1 Day)</li>
+        <li>Create infographics to share the project with school authorities. (Graphic Design, 2 Days)</li>
+        <li>Administer the form and collect the students' responses. (All team, 1 Day)</li>
+        <li>Assess the condition of the air conditioning units. (Industrial Maintenance and Combustion, 3 days)</li>
+        <li>Prepare the request, including the findings and evidence, and submit it to the school authorities. (Representatives, 2 days)</li>
+        <li>If no solution is reached, organize a voluntary and transparent collection, or submit a request to a higher authority. (All team)</li>
+      </ol>
+      <p>
+        <strong>Resources:</strong> Computers, Digital forms (Google Forms), Design materials (Canva), Tools and protective equipment for technical assessments of air conditioning units, Paper, printed materials, and documents for the formal request.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 9. HOW WILL WE KNOW IF IT WORKS? -->
+    <article id="sec-09" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">09</span>
+        <h2>How Will We Know If It Works?</h2>
+      </div>
+      <ul class="info-list">
+        <li><strong>Student participation:</strong> the number of students who responded to the digital form.</li>
+        <li><strong>Identification of needs:</strong> the number of classrooms evaluated and the classification of those requiring new equipment or maintenance.</li>
+        <li><strong>Diagnostic results:</strong> the creation of charts and statistics showing which classrooms have the most significant temperature-related issues.</li>
+        <li><strong>Response from the authorities:</strong> verifying whether the school addresses the request and provides a solution.</li>
+      </ul>
+      <p>
+        If the project yields positive outcomes, students will be able to attend classes in spaces with more suitable temperatures, improving their learning conditions and comfort. Furthermore, the institution will have organized data to help identify future maintenance needs and equipment installation requirements.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 10. RISK AND PLAN B -->
+    <article id="sec-10" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">10</span>
+        <h2>Risk and Plan B</h2>
+      </div>
+      <h3>What could go wrong?</h3>
+      <ol class="numbered-list">
+        <li>The ventilation system could stop working, the air filters could become blocked, or there could be a lack of electricity.</li>
+        <li>The ventilation system could be too expensive to maintain or repair.</li>
+        <li>The ventilation system could require water to cool the air, but there might not be enough water available.</li>
+        <li>High temperatures outside the modules could make the ventilation system less effective.</li>
+      </ol>
+      <h3>What would we do if it fails?</h3>
+      <ol class="numbered-list">
+        <li>We would use backup ventilation systems, replace the air filters, and check the air quality regularly.</li>
+        <li>We would use energy-efficient equipment, look for affordable replacement parts, and create a maintenance budget.</li>
+        <li>We would use a water-saving cooling system and recycle water whenever possible.</li>
+        <li>We would improve insulation and use additional cooling systems to maintain a comfortable temperature.</li>
+      </ol>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 11. A LOOK TO THE FUTURE -->
+    <article id="sec-11" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">11</span>
+        <h2>A Look to the Future</h2>
+      </div>
+      <p>
+        <strong>Continuity:</strong> Future generations of students will be able to continue using the digital form to assess classroom conditions and report new needs. They will also be able to track the status of submitted requests and advocate for equipment inspections to prevent issues from recurring. The intention is for this project to be more than just a temporary solution; it is designed to remain in use and continue to be improved over the years.
+      </p>
+      <p>
+        <strong>If it remains unresolved in 5 to 10 years:</strong> High temperatures inside the classrooms could continue to cause discomfort and hinder students' ability to concentrate. Furthermore, air conditioning units that do not receive maintenance could deteriorate further, leading to higher repair costs and an eventual need for replacement.
+      </p>
+      <p>
+        <strong>If it gets resolved:</strong> The school will offer better study conditions for the students, and the school itself will enjoy a better reputation.
+      </p>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+
+    <!-- 12. SOURCES -->
+    <article id="sec-12" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">12</span>
+        <h2>Sources</h2>
+      </div>
+      <ul class="info-list">
+        <li>Surveys conducted</li>
+        <li>Observations regarding the condition and operation of the institution's air conditioning units.</li>
+        <li>
+          <a href="https://www.datos.gob.mx/dataset/informacion_infraestructura_fisica_educativa" target="_blank" rel="noopener noreferrer" class="source-link">
+            https://www.datos.gob.mx/dataset/informacion_infraestructura_fisica_educativa
+          </a>
+        </li>
+        <li>
+          <a href="https://www.gob.mx/conuee/acciones-y-programas/enfriamientos-y-ventilacion" target="_blank" rel="noopener noreferrer" class="source-link">
+            https://www.gob.mx/conuee/acciones-y-programas/enfriamientos-y-ventilacion
+          </a>
+        </li>
+      </ul>
+      <div class="media-slot media-slot--hidden" aria-hidden="true"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Aurora Team</p>
+    <div class="footer-links">
+      <a href="index.html" class="back-top">Cover</a>
+      <a href="#sec-01" class="back-top">Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
