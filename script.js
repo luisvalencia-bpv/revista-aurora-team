@@ -64,3 +64,33 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+
+// lo de abajo es para la musica
+// que se pare y se reproduzca manualmente gigigigi
+
+const musicToggle = document.getElementById("musicToggle");
+const musicIcon = document.getElementById("musicIcon");
+const bgMusic = document.getElementById("bgMusic");
+
+const PLAY_ICON = '<polygon points="6,4 20,12 6,20"></polygon>';
+const PAUSE_ICON = '<rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect>';
+
+if (musicToggle && bgMusic) {
+  musicToggle.addEventListener("click", async () => {
+    try {
+      if (bgMusic.paused) {
+        await bgMusic.play();
+        musicToggle.setAttribute("aria-pressed", "true");
+        musicToggle.setAttribute("aria-label", "Pause background music");
+        if (musicIcon) musicIcon.innerHTML = PAUSE_ICON;
+      } else {
+        bgMusic.pause();
+        musicToggle.setAttribute("aria-pressed", "false");
+        musicToggle.setAttribute("aria-label", "Play background music");
+        if (musicIcon) musicIcon.innerHTML = PLAY_ICON;
+      }
+    } catch (error) {
+      console.error("Error reproducing audio:", error);
+    }
+  });
+}
